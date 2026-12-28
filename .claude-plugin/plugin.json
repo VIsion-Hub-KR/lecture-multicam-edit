@@ -1,0 +1,18 @@
+{
+  "name": "lecture-multicam-edit",
+  "description": "여러 카메라와 화면 녹화로 찍은 수업을 화면 녹화 중심으로 편집하고 자막까지 넣는 스킬 (macOS, 프리미어 프로)",
+  "author": {
+    "name": "VIsion-Hub-KR"
+  },
+  "homepage": "https://github.com/VIsion-Hub-KR/lecture-multicam-edit",
+  "repository": "https://github.com/VIsion-Hub-KR/lecture-multicam-edit",
+  "keywords": [
+    "video",
+    "lecture",
+    "multicam",
+    "premiere",
+    "captions",
+    "macos"
+  ],
+  "license": "MIT"
+}

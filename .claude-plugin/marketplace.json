@@ -1,0 +1,14 @@
+{
+  "name": "lecture-multicam-edit",
+  "owner": {
+    "name": "VIsion-Hub-KR"
+  },
+  "description": "강의 멀티캠 편집 스킬 1개를 담은 마켓플레이스",
+  "plugins": [
+    {
+      "name": "lecture-multicam-edit",
+      "source": "./",
+      "description": "여러 카메라와 화면 녹화로 찍은 수업을 화면 녹화 중심으로 편집하고 자막까지 넣는 스킬 (macOS, 프리미어 프로)"
+    }
+  ]
+}
